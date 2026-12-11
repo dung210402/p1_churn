@@ -41,4 +41,9 @@ Các đường dẫn truy cập:
 - **API dự đoán khách hàng rời bỏ:** https://p1-churn-1-0-1.onrender.com/predict
 - **API trả về chỉ số đánh giá mô hình:** https://p1-churn-1-0-1.onrender.com/metrics
 
-  
+  <img width="1920" height="1080" alt="Screenshot (366)" src="https://github.com/user-attachments/assets/61daf0a2-2957-4c40-8cc4-4806cbb3f0b0" />
+<img width="1920" height="1080" alt="Screenshot (367)" src="https://github.com/user-attachments/assets/44413f78-4f38-4a5a-bbaa-f57a52fdb947" />
+<img width="1920" height="1080" alt="Screenshot (368)" src="https://github.com/user-attachments/assets/246141aa-1fb9-4122-8ccb-f4d98459a833" />
+<img width="1920" height="1080" alt="Screenshot (369)" src="https://github.com/user-attachments/assets/4f18cfea-17e8-4b0a-bad4-1bde2eda3faa" />
+
+
