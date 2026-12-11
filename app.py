@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 HERE = Path(__file__).resolve().parent
 ARTIFACT_PATH = HERE / "artifacts" / "model.pkl"
-
+METRICS_PATH = HERE / "artifacts" / "metrics.json"
 app = FastAPI(
     title="p1_churn",
     description="Customer churn predictor"
@@ -99,3 +99,23 @@ def predict(customer: Customer):
         "label": label,
         "proba": round(proba, 4),
     }
+# ==========================================
+# 6. MODEL METRICS API
+# ==========================================
+
+@app.get("/metrics")
+def get_metrics():
+    """Return saved model evaluation metrics."""
+
+    import json
+
+    if not METRICS_PATH.exists():
+        raise FileNotFoundError(
+            f"Metrics file not found: {METRICS_PATH}. "
+            "Please run train.py first."
+        )
+
+    with open(METRICS_PATH, "r") as f:
+        metrics = json.load(f)
+
+    return metrics
